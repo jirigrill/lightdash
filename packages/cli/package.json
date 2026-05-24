@@ -25,13 +25,13 @@
         "google-auth-library": "^8.5.1",
         "inquirer": "^8.2.4",
         "js-yaml": "^4.1.0",
-        "lodash": "^4.17.21",
+        "lodash": "^4.18.1",
         "node-fetch": "^2.7.0",
         "nunjucks": "^3.2.3",
         "ora": "5.4.1",
         "parse-node-version": "^2.0.0",
         "unique-names-generator": "^4.7.1",
-        "uuid": "^11.0.3"
+        "uuid": "^14.0.0"
     },
     "description": "Lightdash CLI tool",
     "devDependencies": {
